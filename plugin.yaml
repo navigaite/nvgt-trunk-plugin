@@ -32,10 +32,10 @@ lint:
   enabled:
     # --- JavaScript / TypeScript ---
     - eslint@10.16.0
-    - prettier@3.10.1:
+    - prettier@3.10.2:
         packages:
           - prettier-plugin-tailwindcss@0.8.1
-    - stylelint@18.1.0:
+    - stylelint@18.2.0:
         packages:
           - stylelint-config-standard@41.1.0
           - stylelint-config-tailwindcss@1.0.1
@@ -58,12 +58,12 @@ lint:
     - clang-tidy@17.0.1
     - pragma-once
     # --- Shell ---
-    - shellcheck@0.11.0
+    - shellcheck@0.12.0
     - shfmt@3.6.0
     # --- Docker ---
     - hadolint@2.15.1
     # --- Infrastructure as Code ---
-    - checkov@3.4.11
+    - checkov@3.4.14
     - terrascan@1.19.9
     - cfnlint@1.61.0
     - buildifier@10.2.0
@@ -72,17 +72,17 @@ lint:
     - yamllint@1.38.0
     - taplo@0.10.0
     - sql-formatter@15.10.0
-    - prisma@8.0.0-rc.36
+    - prisma@8.0.0-rc.39
     # --- Documentation ---
     - markdownlint@0.50.1
     - markdown-link-check@3.13.7
     # --- Security ---
     - trufflehog@3.100.1
-    - semgrep@1.187.0
+    - semgrep@1.188.0
     - osv-scanner@2.7.1
     # --- CI / Config ---
     - actionlint@1.7.12
-    - renovate@45.4.0
+    - renovate@45.14.1
     - dotenv-linter@4.0.0
     - dustilock@1.2.0
     - nancy@2.1.1
