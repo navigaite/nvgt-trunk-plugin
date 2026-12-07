@@ -72,7 +72,7 @@ lint:
     - yamllint@1.38.0
     - taplo@0.10.0
     - sql-formatter@15.10.0
-    - prisma@8.0.0-rc.39
+    - prisma@8.0.0-rc.40
     # --- Documentation ---
     - markdownlint@0.50.1
     - markdown-link-check@3.13.7
@@ -82,7 +82,7 @@ lint:
     - osv-scanner@2.7.1
     # --- CI / Config ---
     - actionlint@1.7.12
-    - renovate@45.14.1
+    - renovate@45.17.1
     - dotenv-linter@4.0.0
     - dustilock@1.2.0
     - nancy@2.1.1
