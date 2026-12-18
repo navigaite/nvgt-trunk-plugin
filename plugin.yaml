@@ -5,7 +5,7 @@
 version: 0.1
 required_trunk_version: '>= 1.22.0'
 cli:
-  version: 1.29.0
+  version: 1.30.0
 # Applicable linters and actions will run with these runtime versions
 runtimes:
   enabled:
@@ -43,8 +43,8 @@ lint:
     - sort-package-json@4.1.0
     - svgo@4.1.0
     # --- Python (ruff replaces black, isort, pylint, bandit, flake8) ---
-    - ruff@0.17.7
-    - mypy@2.4.1
+    - ruff@0.17.8
+    - mypy@2.5.0
     # --- Go ---
     - gofmt@1.20.4
     - golangci-lint@2.16.0
@@ -65,24 +65,24 @@ lint:
     # --- Infrastructure as Code ---
     - checkov@3.4.15
     - terrascan@1.19.9
-    - cfnlint@1.63.0
+    - cfnlint@1.64.0
     - buildifier@10.3.0
     # --- Data formats ---
     - yamlfmt@0.21.0
     - yamllint@1.38.0
     - taplo@0.10.0
-    - sql-formatter@15.10.0
-    - prisma@8.0.0-rc.43
+    - sql-formatter@15.10.1
+    - prisma@8.0.0-rc.45
     # --- Documentation ---
     - markdownlint@0.50.1
     - markdown-link-check@3.13.7
     # --- Security ---
     - trufflehog@3.100.1
-    - semgrep@1.189.0
+    - semgrep@1.190.0
     - osv-scanner@2.7.1
     # --- CI / Config ---
     - actionlint@1.7.12
-    - renovate@45.32.5
+    - renovate@45.41.4
     - dotenv-linter@4.0.0
     - dustilock@1.2.0
     - nancy@2.1.1
