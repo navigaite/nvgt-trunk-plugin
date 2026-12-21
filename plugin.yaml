@@ -5,7 +5,7 @@
 version: 0.1
 required_trunk_version: '>= 1.22.0'
 cli:
-  version: 1.30.0
+  version: 1.31.0
 # Applicable linters and actions will run with these runtime versions
 runtimes:
   enabled:
@@ -40,7 +40,7 @@ lint:
           - stylelint-config-standard@41.1.0
           - stylelint-config-tailwindcss@1.0.1
           - stylelint-config-clean-order@10.0.0
-    - sort-package-json@4.1.0
+    - sort-package-json@4.2.0
     - svgo@4.1.0
     # --- Python (ruff replaces black, isort, pylint, bandit, flake8) ---
     - ruff@0.17.8
@@ -61,7 +61,7 @@ lint:
     - shellcheck@0.12.0
     - shfmt@3.6.0
     # --- Docker ---
-    - hadolint@2.16.1
+    - hadolint@2.17.0
     # --- Infrastructure as Code ---
     - checkov@3.4.15
     - terrascan@1.19.9
@@ -77,12 +77,12 @@ lint:
     - markdownlint@0.50.1
     - markdown-link-check@3.13.7
     # --- Security ---
-    - trufflehog@3.100.1
+    - trufflehog@3.100.2
     - semgrep@1.190.0
-    - osv-scanner@2.7.1
+    - osv-scanner@2.8.0
     # --- CI / Config ---
     - actionlint@1.7.12
-    - renovate@45.41.4
+    - renovate@45.44.5
     - dotenv-linter@4.0.0
     - dustilock@1.2.0
     - nancy@2.1.1
