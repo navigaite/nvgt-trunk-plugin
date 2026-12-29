@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.4.3](https://github.com/navigaite/nvgt-trunk-plugin/compare/v5.4.2...v5.4.3) (2026-12-29)
+
+
+### 🐛 Bug Fixes
+
+* **actionlint:** download the enabled version from the original project ([#203](https://github.com/navigaite/nvgt-trunk-plugin/issues/203)) ([2450ec1](https://github.com/navigaite/nvgt-trunk-plugin/commit/2450ec1836f26fb0f43dbbeda96d250b05d37538))
+
 ## [5.4.2](https://github.com/navigaite/nvgt-trunk-plugin/compare/v5.4.1...v5.4.2) (2026-10-07)
 
 
