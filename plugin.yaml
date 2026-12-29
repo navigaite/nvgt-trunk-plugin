@@ -13,6 +13,27 @@ runtimes:
     - node@25.9.0
     - python@3.13.3
     - ruby@3.4.2
+# trunk-io/plugins v1.12.0 downloads actionlint from the fork kjanat/actionlint,
+# which has no release 1.7.12: every check of a changed workflow ended in a 404.
+# The version enabled below comes from the original project, so its download is
+# defined here. Moving to the fork means a new version and new findings; then
+# this block goes.
+downloads:
+  - name: actionlint
+    downloads:
+      - os:
+          linux: linux
+          macos: darwin
+        cpu:
+          x86_64: amd64
+          arm_64: arm64
+        url: https://github.com/rhysd/actionlint/releases/download/v${version}/actionlint_${version}_${os}_${cpu}.tar.gz
+      - os:
+          windows: windows
+        cpu:
+          x86_64: amd64
+          arm_64: arm64
+        url: https://github.com/rhysd/actionlint/releases/download/v${version}/actionlint_${version}_${os}_${cpu}.zip
 lint:
   definitions:
     - name: eslint
